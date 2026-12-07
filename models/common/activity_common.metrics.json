@@ -1,0 +1,33 @@
+{
+  "model_name": "lightgbm_balanced",
+  "model_version": "activity-v2",
+  "source_data": "synthetic_bootstrap",
+  "training_rows": 300199,
+  "validation_metrics": {
+    "accuracy": 0.319000027994737,
+    "balanced_accuracy": 0.309902481104954,
+    "macro_precision": 0.33106893741651217,
+    "macro_recall": 0.309902481104954,
+    "macro_f1": 0.27190356250813275,
+    "weighted_f1": 0.29802645992759197
+  },
+  "test_metrics": {
+    "accuracy": 0.32644025032775126,
+    "balanced_accuracy": 0.3072708088018022,
+    "macro_precision": 0.3273269181091537,
+    "macro_recall": 0.3072708088018022,
+    "macro_f1": 0.2688400436747252,
+    "weighted_f1": 0.30373008176786476
+  },
+  "feature_schema": [
+    "day_of_week",
+    "previous_activity",
+    "previous_2_activity",
+    "hour",
+    "previous_activity_streak",
+    "recent_study_minutes",
+    "recent_exercise_minutes",
+    "recent_social_minutes",
+    "recent_music_minutes"
+  ]
+}

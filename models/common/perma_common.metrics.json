@@ -1,0 +1,73 @@
+{
+  "model_name": "ridge",
+  "model_version": "perma-v2",
+  "source_data": "synthetic_bootstrap",
+  "training_rows": 52800,
+  "validation_metrics": {
+    "mae": 0.5118527313250685,
+    "rmse": 0.6467585706342346,
+    "r2": 0.47188433540273805,
+    "per_dimension_mae": {
+      "p_score": 0.5178093128320984,
+      "e_score": 0.49521247069853935,
+      "r_score": 0.5093056225582147,
+      "m_score": 0.5233901752322071,
+      "a_score": 0.5135460753042808
+    },
+    "per_dimension_rmse": {
+      "p_score": 0.6497396953331145,
+      "e_score": 0.6240923980692323,
+      "r_score": 0.6497002475946845,
+      "m_score": 0.6638228887307883,
+      "a_score": 0.6458010615486285
+    }
+  },
+  "test_metrics": {
+    "mae": 0.5124544189681856,
+    "rmse": 0.6484744425066707,
+    "r2": 0.49950427218582905,
+    "per_dimension_mae": {
+      "p_score": 0.4991203812205154,
+      "e_score": 0.5093670374593495,
+      "r_score": 0.5183762540316669,
+      "m_score": 0.5106995970590638,
+      "a_score": 0.5247088250703309
+    },
+    "per_dimension_rmse": {
+      "p_score": 0.6349228269702343,
+      "e_score": 0.6405396866160398,
+      "r_score": 0.6570903655909689,
+      "m_score": 0.6485751827769025,
+      "a_score": 0.6608781357535366
+    }
+  },
+  "feature_schema": [
+    "study_minutes",
+    "class_minutes",
+    "exercise_minutes",
+    "social_minutes",
+    "family_minutes",
+    "music_minutes",
+    "gaming_minutes",
+    "work_minutes",
+    "hobby_minutes",
+    "outdoor_minutes",
+    "travel_minutes",
+    "rest_minutes",
+    "angry_pct",
+    "disgust_pct",
+    "scared_pct",
+    "happy_pct",
+    "sad_pct",
+    "surprised_pct",
+    "neutral_pct",
+    "has_previous_day",
+    "previous_p",
+    "previous_e",
+    "previous_r",
+    "previous_m",
+    "previous_a",
+    "previous_life_satisfaction",
+    "day_of_week_num"
+  ]
+}

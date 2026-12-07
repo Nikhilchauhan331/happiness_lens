@@ -1,0 +1,39 @@
+{
+  "model_name": "lightgbm",
+  "model_version": "activity-v2",
+  "source_data": "bls_atus_2024",
+  "training_rows": 55570,
+  "validation_metrics": {
+    "accuracy": 0.6263487411749035,
+    "balanced_accuracy": 0.22618466257569578,
+    "macro_precision": 0.3139232003238475,
+    "macro_recall": 0.22618466257569578,
+    "macro_f1": 0.23337013558205966,
+    "weighted_f1": 0.5753818178246105,
+    "top_3_accuracy": 0.8488077794058878
+  },
+  "test_metrics": {
+    "accuracy": 0.6181251693308046,
+    "balanced_accuracy": 0.2200973276197616,
+    "macro_precision": 0.313101828131543,
+    "macro_recall": 0.2200973276197616,
+    "macro_f1": 0.22520017404872383,
+    "weighted_f1": 0.5688545991972445,
+    "top_3_accuracy": 0.8477377404497426
+  },
+  "test_frequency_baseline": {
+    "accuracy": 0.35586561907342185,
+    "top_3_accuracy": 0.7515578434028719
+  },
+  "feature_schema": [
+    "day_of_week",
+    "previous_activity",
+    "previous_2_activity",
+    "hour",
+    "previous_activity_streak",
+    "recent_study_minutes",
+    "recent_exercise_minutes",
+    "recent_social_minutes",
+    "recent_music_minutes"
+  ]
+}
