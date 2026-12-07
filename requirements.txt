@@ -1,0 +1,14 @@
+pandas>=2.0,<3
+numpy>=1.24,<2
+scikit-learn>=1.3,<2
+joblib>=1.3,<2
+streamlit>=1.35,<2
+plotly>=5.18,<6
+opencv-python>=4.8,<4.12
+Pillow>=10.0,<11
+lightgbm>=4.0,<5
+# TensorFlow is optional and needed only for the FER .h5 facial-emotion model.
+# On Python 3.10 + Windows, tensorflow>=2.15,<2.18 is recommended.
+# The supplied Doggomaniacs FER weights are loaded through the documented
+# 48x48 grayscale architecture when the HDF5 file is weights-only.
+# Install separately with: pip install "tensorflow>=2.15,<2.22"
